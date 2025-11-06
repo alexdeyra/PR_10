@@ -1,0 +1,69 @@
+﻿<Page x:Class="PR8.Pages.EditPatientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Редактирование пациента"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Border Grid.Row="0" Background="{DynamicResource SurfaceBrush}" Padding="20" Margin="10">
+            <TextBlock Text="Редактирование информации о пациенте" 
+                       FontSize="28" FontWeight="Bold" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Форма редактирования -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="600"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="1">
+
+                    <!-- Фамилия -->
+                    <TextBlock Text="Фамилия:" FontSize="18" FontWeight="Bold" Margin="0,20,0,10"/>
+                    <TextBox x:Name="LastNameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"/>
+
+                    <!-- Имя -->
+                    <TextBlock Text="Имя:" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                    <TextBox x:Name="NameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"/>
+
+                    <!-- Отчество -->
+                    <TextBlock Text="Отчество:" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                    <TextBox x:Name="MiddleNameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"/>
+
+                    <!-- Дата рождения -->
+                    <TextBlock Text="Дата рождения:" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                    <DatePicker x:Name="BirthdayDatePicker" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"/>
+
+                    <!-- Телефон -->
+                    <TextBlock Text="Телефон:" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                    <TextBox x:Name="PhoneTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"/>
+
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Кнопки -->
+        <Border Grid.Row="2" Background="{DynamicResource SurfaceBrush}" Padding="20">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Сохранить изменения" Click="SaveButton_Click" 
+                        FontSize="16" FontWeight="Bold"
+                        Padding="40,15" Margin="0,0,20,0"
+                        Style="{StaticResource AddButtonStyle}"/>
+                <Button Content="Отмена" Click="CancelButton_Click" 
+                        FontSize="16" FontWeight="Bold"
+                        Padding="40,15"/>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+</Page>

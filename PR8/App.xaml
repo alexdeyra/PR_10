@@ -1,0 +1,15 @@
+﻿<Application x:Class="PR8.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:PR8"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/PR8;component/Styles/Colors/LightTheme.xaml"/>
+                <ResourceDictionary Source="/PR8;component/Styles/UI/Buttons.xaml"/>
+                <ResourceDictionary Source="/PR8;component/Styles/UI/TextStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

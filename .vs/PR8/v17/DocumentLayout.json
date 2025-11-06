@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|c:\\users\\shugu\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\pr_10\\pr8\\styles\\ui\\textstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\styles\\ui\\textstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\styles\\ui\\buttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\styles\\ui\\buttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\pr8\\pages\\maindoctorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CE2631-ABAD-4048-9868-9262D1F6BB89}|PR8\\PR8.csproj|solutionrelative:pr8\\pages\\maindoctorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "PR8\\Styles\\Colors\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeToolTip": "PR8\\Styles\\Colors\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:49:22.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\UI\\TextStyles.xaml",
+              "RelativeDocumentMoniker": "PR8\\Styles\\UI\\TextStyles.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\UI\\TextStyles.xaml",
+              "RelativeToolTip": "PR8\\Styles\\UI\\TextStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:48:05.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Buttons.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\UI\\Buttons.xaml",
+              "RelativeDocumentMoniker": "PR8\\Styles\\UI\\Buttons.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Styles\\UI\\Buttons.xaml",
+              "RelativeToolTip": "PR8\\Styles\\UI\\Buttons.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:32:14.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditPatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\EditPatientPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\EditPatientPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\EditPatientPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\EditPatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:11:17.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\AppointmentPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\AppointmentPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\AppointmentPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\AppointmentPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:31:24.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreatePatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\CreatePatientPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\CreatePatientPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\CreatePatientPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\CreatePatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:30:36.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainDoctorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\MainDoctorPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\MainDoctorPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\MainDoctorPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\MainDoctorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:30:02.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:29:31.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "PR8\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "PR8\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:29:11.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PR8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\shugu\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\PR_10\\PR8\\MainWindow.xaml",
+              "RelativeToolTip": "PR8\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T10:28:58.098Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

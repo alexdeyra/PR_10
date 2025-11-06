@@ -1,0 +1,155 @@
+﻿<Page x:Class="PR8.Pages.AppointmentPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Прием пациента"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="300"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Информация о пациенте -->
+            <Border Grid.Row="0" Background="{DynamicResource SurfaceBrush}" Padding="20" Margin="0,0,0,20" CornerRadius="5">
+                <StackPanel>
+                    <TextBlock Text="Прием пациента" 
+                               FontSize="24" FontWeight="Bold" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBlock Text="{Binding PatientInfo}" 
+                               FontSize="16" FontWeight="Bold" 
+                               Margin="0,0,0,5"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBlock Text="{Binding PatientAge}" 
+                               FontSize="14" 
+                               Margin="0,0,0,5"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBlock Text="{Binding PatientBirthday}" 
+                               FontSize="14" 
+                               Margin="0,0,0,5"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBlock Text="{Binding PatientPhone}" 
+                               FontSize="14" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBlock Text="{Binding DaysSinceLastAppointment}" 
+                               FontSize="14" FontWeight="Bold"
+                               Foreground="{DynamicResource PrimaryBrush}"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Форма нового приема -->
+            <Border Grid.Row="1" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="5" Margin="0,0,0,20">
+                <StackPanel>
+                    <!-- Заголовок -->
+                    <Border Background="{DynamicResource SurfaceBrush}" Padding="15" CornerRadius="5,5,0,0">
+                        <TextBlock Text="Новый прием" 
+                                   FontSize="18" FontWeight="Bold"
+                                   Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    </Border>
+
+                    <!-- Поля ввода -->
+                    <StackPanel Margin="20" MinHeight="250">
+                        <TextBlock Text="Диагноз:" 
+                                   FontSize="16" FontWeight="Bold" 
+                                   Margin="0,0,0,10"
+                                   Foreground="{DynamicResource TextPrimaryBrush}"/>
+                        <TextBox x:Name="DiagnosisTextBox" Height="60" FontSize="14" Padding="10" Margin="0,0,0,20"
+                                Text="{Binding CurrentAppointment.Diagnosis, UpdateSourceTrigger=PropertyChanged}"
+                                Foreground="{DynamicResource TextPrimaryBrush}"
+                                Background="{DynamicResource SurfaceBrush}"/>
+
+                        <TextBlock Text="Рекомендации:" 
+                                   FontSize="16" FontWeight="Bold" 
+                                   Margin="0,0,0,10"
+                                   Foreground="{DynamicResource TextPrimaryBrush}"/>
+                        <TextBox x:Name="RecommendationsTextBox" Height="120" FontSize="14" Padding="10" Margin="0,0,0,20"
+                                Text="{Binding CurrentAppointment.Recommendations, UpdateSourceTrigger=PropertyChanged}"
+                                TextWrapping="Wrap" AcceptsReturn="True"
+                                Foreground="{DynamicResource TextPrimaryBrush}"
+                                Background="{DynamicResource SurfaceBrush}"/>
+                    </StackPanel>
+
+                    <!-- Кнопка сохранения -->
+                    <Border Background="{DynamicResource SurfaceBrush}" Padding="15" CornerRadius="0,0,5,5">
+                        <Button Content="Сохранить прием" Click="SaveAppointment_Click" 
+                                FontSize="16" FontWeight="Bold"
+                                Padding="40,15" HorizontalAlignment="Center" MinWidth="200"
+                                Style="{StaticResource AddButtonStyle}"
+                                IsEnabled="{Binding CurrentAppointment.IsValid}"/>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+            <!-- Кнопка редактирования -->
+            <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,20">
+                <Button Content="Изменить информацию о пациенте" Click="EditPatient_Click"
+                        FontSize="14" FontWeight="Bold"
+                        Padding="25,12"/>
+            </StackPanel>
+
+            <!-- История приемов -->
+            <Border Grid.Row="3" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="5" Margin="0,0,0,20">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Заголовок истории -->
+                    <Border Grid.Row="0" Background="{DynamicResource SurfaceBrush}" Padding="15" CornerRadius="5,5,0,0">
+                        <TextBlock Text="История приемов" 
+                                   FontSize="18" FontWeight="Bold"
+                                   Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    </Border>
+
+                    <!-- ListView с работающим скроллом -->
+                    <ListView Grid.Row="1" 
+                             x:Name="AppointmentsListView" 
+                             ItemsSource="{Binding AppointmentHistory}"
+                             FontSize="12" 
+                             ScrollViewer.VerticalScrollBarVisibility="Auto"
+                             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                             Background="{DynamicResource BackgroundBrush}">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="10" Margin="2"
+                                        Background="{DynamicResource SurfaceBrush}">
+                                    <StackPanel>
+                                        <TextBlock FontWeight="Bold"
+                                                   Foreground="{DynamicResource TextPrimaryBrush}">
+                                            <Run Text="Дата приема:"/>
+                                            <Run Text="{Binding Date, StringFormat=dd.MM.yyyy HH:mm}"/>
+                                        </TextBlock>
+                                        <TextBlock Margin="0,5,0,0"
+                                                   Foreground="{DynamicResource TextPrimaryBrush}">
+                                            <Run Text="Диагноз:" FontWeight="Bold"/>
+                                            <Run Text="{Binding Diagnosis}"/>
+                                        </TextBlock>
+                                        <TextBlock TextWrapping="Wrap" Margin="0,5,0,0"
+                                                   Foreground="{DynamicResource TextPrimaryBrush}">
+                                            <Run Text="Рекомендации:" FontWeight="Bold"/>
+                                            <Run Text="{Binding Recommendations}"/>
+                                        </TextBlock>
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </Grid>
+            </Border>
+
+            <!-- Кнопка назад -->
+            <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Назад к списку пациентов" Click="BackButton_Click" 
+                        FontSize="14" FontWeight="Bold"
+                        Padding="30,12"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

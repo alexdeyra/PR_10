@@ -1,0 +1,109 @@
+﻿<Page x:Class="PR8.Pages.CreatePatientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:sys="clr-namespace:System;assembly=mscorlib"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      mc:Ignorable="d" 
+      Title="Создание пациента"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Border Grid.Row="0" Background="{DynamicResource SurfaceBrush}" Padding="20" Margin="10">
+            <TextBlock Text="Создание нового пациента" 
+                       FontSize="28" FontWeight="Bold" 
+                       HorizontalAlignment="Center"
+                       Foreground="{DynamicResource TextPrimaryBrush}"/>
+        </Border>
+
+        <!-- Форма ввода -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="600"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="1">
+
+                    <!-- Фамилия -->
+                    <TextBlock Text="Фамилия:" 
+                               FontSize="18" FontWeight="Bold" 
+                               Margin="0,20,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBox x:Name="LastNameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"
+                             Text="Введите фамилию" 
+                             Foreground="Gray"
+                             Background="{DynamicResource SurfaceBrush}"
+                             GotFocus="TextBox_GotFocus" LostFocus="TextBox_LostFocus"/>
+
+                    <!-- Имя -->
+                    <TextBlock Text="Имя:" 
+                               FontSize="18" FontWeight="Bold" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBox x:Name="NameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"
+                             Text="Введите имя" 
+                             Foreground="Gray"
+                             Background="{DynamicResource SurfaceBrush}"
+                             GotFocus="TextBox_GotFocus" LostFocus="TextBox_LostFocus"/>
+
+                    <!-- Отчество -->
+                    <TextBlock Text="Отчество:" 
+                               FontSize="18" FontWeight="Bold" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBox x:Name="MiddleNameTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"
+                             Text="Введите отчество" 
+                             Foreground="Gray"
+                             Background="{DynamicResource SurfaceBrush}"
+                             GotFocus="TextBox_GotFocus" LostFocus="TextBox_LostFocus"/>
+
+                    <!-- Дата рождения -->
+                    <TextBlock Text="Дата рождения:" 
+                               FontSize="18" FontWeight="Bold" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <DatePicker x:Name="BirthdayDatePicker" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"
+                               SelectedDate="{x:Static sys:DateTime.Now}"
+                               Background="{DynamicResource SurfaceBrush}"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+
+                    <!-- Телефон -->
+                    <TextBlock Text="Телефон:" 
+                               FontSize="18" FontWeight="Bold" 
+                               Margin="0,0,0,10"
+                               Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <TextBox x:Name="PhoneTextBox" Height="45" FontSize="16" Padding="10" Margin="0,0,0,20"
+                             Text="Введите телефон" 
+                             Foreground="Gray"
+                             Background="{DynamicResource SurfaceBrush}"
+                             GotFocus="TextBox_GotFocus" LostFocus="TextBox_LostFocus"/>
+
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Кнопки -->
+        <Border Grid.Row="2" Background="{DynamicResource SurfaceBrush}" Padding="20">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Сохранить" Click="SaveButton_Click" 
+                        FontSize="16" FontWeight="Bold"
+                        Padding="40,15" Margin="0,0,20,0"
+                        Style="{StaticResource AddButtonStyle}"/>
+                <Button Content="Отмена" Click="CancelButton_Click" 
+                        FontSize="16" FontWeight="Bold"
+                        Padding="40,15"/>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+</Page>
